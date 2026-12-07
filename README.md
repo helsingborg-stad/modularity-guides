@@ -2,6 +2,8 @@
 
 Addon for Modularity for creating guides
 
+The locked wpservice 3.0.0 dependency supports PHP 8.2 through 8.5.
+
 ## How a guide works
 
 Guides are shown **step by step**: one question at a time, with a progress sidebar and a summary page.
