@@ -1,3 +1,17 @@
+@if (empty($hasContent))
+    @if (current_user_can('edit_modules'))
+        @notice([
+            'type' => 'info',
+            'message' => [
+                'title' => __('Guide', 'modularity-guides'),
+                'text' => __('Add a step to display this guide.', 'modularity-guides'),
+            ],
+            'icon' => ['name' => 'info'],
+        ])
+        @endnotice
+    @endif
+    @php return; @endphp
+@endif
 {{-- Guide module (step by step). All data is prepared in Helper\Wizard\ViewModel. --}}
 @if (!$wizard['hasQuestions'])
     {{-- No answer options: show the content as it is, without the step by step frame. --}}

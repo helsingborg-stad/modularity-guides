@@ -595,3 +595,6 @@ msgstr "Visar växlingsnycklar för innehållet i det här avsnittet. De flesta 
 #: source/php/AcfFields/php/modularity-guides-fields.php:593
 msgid "Only show this answer when the visitor has chosen any of these answers in an earlier question. Leave empty to always show."
 msgstr "Visa bara det här svaret när besökaren har valt något av dessa svar i en tidigare fråga. Lämna tomt för att alltid visa."
+
+msgid "Add a step to display this guide."
+msgstr "Lägg till ett steg för att visa guiden."
