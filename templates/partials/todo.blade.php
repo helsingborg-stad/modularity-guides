@@ -32,7 +32,7 @@
                                     @link([
                                         'href' => $item['link_url']
                                     ])
-                                        {{ $lang['read_more'] }}
+                                        {{ $lang->read_more }}
                                     @endlink
                                 @endif
                             </td>
@@ -50,7 +50,7 @@
                 'style' => 'filled',
                 'reversePositions' => true,
                 'size' => 'sm',
-                'text' => $lang['send_as_email'],
+                'text' => $lang->send_as_email,
                 'attributeList' => [
                     'data-open' => "mod-guide-todo-".$stepId,
                 ],
@@ -59,7 +59,7 @@
             @endbutton
 
         @modal([
-            'heading' => $lang['send_todo_list'],
+            'heading' => $lang->send_todo_list,
             'isPanel' => false,
             'id' => "mod-guide-todo-".$stepId,
             'overlay' => 'dark',
@@ -83,8 +83,8 @@
                             'id' => 'send-todo-email',
                             'name' => 'email',
                             'autocomplete' => 'email',
-                            'invalidMessage' => $lang['email_error'],
-                            'label' => $lang['email'],
+                            'invalidMessage' => $lang->email_error,
+                            'label' => $lang->email,
                             'required' => true,
                         ])
                         @endfield
@@ -94,7 +94,7 @@
                         <div class="o-grid o-grid--no-margin">
                             <div class="o-grid-fit">
                                 @button([
-                                    'text' => $lang['send'],
+                                    'text' => $lang->send,
                                     'color' => 'primary',
                                     'style' => 'filled',
                                     'type' => 'submit'
@@ -116,7 +116,7 @@
                 @notice([
                     'type' => 'success',
                     'message' => [
-                        'text' => $lang['notice'],
+                        'text' => $lang->notice,
                         'size' => 'sm'
                     ],
                     'classList' => ['js-modularity-guide-todos__notice', 'u-display--none'],
