@@ -32,7 +32,10 @@ class Module extends \Modularity\Module
         $data['fields'] = $fields ?? [];
         $theme = wp_get_theme();
         $data['municipio'] = $theme->name == 'Municipio' || $theme->parent_theme == 'Municipio' ? true : false;
-        $data['lang'] = $this->lang;
+        $data['lang'] = (object) ([
+            'configurationTitle' => $this->nameSingular,
+            'configurationMessage' => __('Add a step to display this guide.', 'modularity-guides'),
+        ] + $this->lang);
         $data['apiUrl'] = get_rest_url(null, MODULARITYGUIDES_API_NAMESPACE . '/modularity-guides/' . $data['id']);
         $data['wizard'] = (new Helper\Wizard\ViewModel(new NativeWpService()))->create(
             $data['fields'],
@@ -46,6 +49,11 @@ class Module extends \Modularity\Module
             $data['wizard']['summarySteps'],
             static fn(array $step): bool => !empty($step['title']) || !empty($step['content']),
         );
+
+        if ($data['hasContent']) {
+            $data['wizardScript'] = wp_json_encode($data['wizard']['script']);
+            $data['wizardNotice'] = esc_html($data['wizard']['notice'] ?? '');
+        }
 
         return $data;
     }
