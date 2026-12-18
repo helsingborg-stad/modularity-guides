@@ -631,3 +631,35 @@ msgstr "De markerade svaren nedan uppfyller inte ett villkor i guiden. Kontakta 
 #: source/php/Helper/Lang.php:63
 msgid "Does not meet the condition"
 msgstr "Uppfyller inte villkoret"
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1834
+msgid "Outcome labels"
+msgstr "Etiketter för utfall"
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1838
+msgid "Shown next to the answers and in the summary. Leave empty to use the default."
+msgstr "Visas bredvid svaren och i sammanfattningen. Lämna tomt för att använda standardtexten."
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1850
+msgid "Label for Continue"
+msgstr "Etikett för Vidare"
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1854
+msgid "Default: Continue"
+msgstr "Standard: Vidare"
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1871
+msgid "Label for Stop"
+msgstr "Etikett för Stopp"
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1875
+msgid "Default: Stop. For example: This usually requires a building permit"
+msgstr "Standard: Stopp. Till exempel: Det här kräver oftast bygglov"
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1892
+msgid "Label for Check"
+msgstr "Etikett för Kontroll"
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1896
+msgid "Default: Check. For example: You need to find this out"
+msgstr "Standard: Kontroll. Till exempel: Det här behöver du ta reda på"

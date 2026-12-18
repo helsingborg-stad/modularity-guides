@@ -33,7 +33,7 @@ class ViewModelTest extends TestCase
         }
         foreach (['summary', 'choose_one', 'choose_many', 'saved_answer', 'note_pass', 'note_stop', 'note_review',
             'your_answers', 'edit', 'not_answered', 'outcome_stop', 'outcome_review', 'created', 'download_done', 'note_chosen',
-            'note_stop_continue', 'note_review_continue', 'outcome_stop_all'] as $key) {
+            'note_stop_continue', 'note_review_continue', 'outcome_stop_all', 'tag_pass', 'tag_stop', 'tag_review'] as $key) {
             $lang['wizard_' . $key] = $key;
         }
 
@@ -130,6 +130,7 @@ class ViewModelTest extends TestCase
         static::assertSame('All stop title', $result['results'][1]['title']);
         static::assertStringContainsString('All stop text', $result['results'][1]['messageHtml']);
         static::assertSame('Own review title', $result['results'][2]['title'], 'Texts on the summary page tab still win');
+        static::assertSame('tag_stop', $result['tagLabels']['stop']['text']);
     }
 
     public function testHandlesMissingSteps(): void

@@ -69,12 +69,12 @@ class ViewModel
             'summarySteps' => array_values(array_filter($steps, static fn(array $step): bool => !$step['hasOptions'])),
             'results' => $this->resultFactory->create($summaryPage, $continueAfterStop ? self::continueResultTexts($lang) : $lang),
             'notice' => trim((string) ($summaryPage['notice'] ?? '')),
+            'tagLabels' => OutcomeLabels::tags($fields, $lang),
             'script' => [
                 ...$this->scriptStrings->create($questions, $lang),
                 'hideOutcomes' => !$showOutcomes,
                 'continueAfterStop' => $continueAfterStop,
-                // "Stops the guide" would be wrong when the guide continues.
-                ...($continueAfterStop ? ['outcomeStop' => $lang['wizard_outcome_stop_all']] : []),
+                ...OutcomeLabels::summary($fields, $lang, $continueAfterStop),
             ],
         ];
     }

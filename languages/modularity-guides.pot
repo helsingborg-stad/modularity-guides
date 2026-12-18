@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-18T15:26:06+00:00\n"
+"POT-Creation-Date: 2026-12-18T15:32:08+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: modularity-guides\n"
@@ -386,6 +386,38 @@ msgstr ""
 
 #: source/php/AcfFields/php/modularity-guides-fields.php:1817
 msgid "Stop and Check do not end the guide. The visitor answers every question, and the summary lists every answer that stops or needs to be checked, with its reason."
+msgstr ""
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1834
+msgid "Outcome labels"
+msgstr ""
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1838
+msgid "Shown next to the answers and in the summary. Leave empty to use the default."
+msgstr ""
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1850
+msgid "Label for Continue"
+msgstr ""
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1854
+msgid "Default: Continue"
+msgstr ""
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1871
+msgid "Label for Stop"
+msgstr ""
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1875
+msgid "Default: Stop. For example: This usually requires a building permit"
+msgstr ""
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1892
+msgid "Label for Check"
+msgstr ""
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1896
+msgid "Default: Check. For example: You need to find this out"
 msgstr ""
 
 #: source/php/Helper/Lang.php:15

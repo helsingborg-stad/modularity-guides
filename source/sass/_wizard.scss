@@ -357,6 +357,14 @@ $container-md: 48em;   // sidebar with step list next to the question, answers n
           color: color('#{$color}-contrast');
         }
       }
+
+      // Own labels from the settings, e.g. "This usually requires a building permit"
+      &--long {
+        text-transform: none;
+        letter-spacing: normal;
+        white-space: normal;
+        max-width: 16em;
+      }
     }
 
     // Toggle content (tips) inside a question

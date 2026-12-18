@@ -1805,6 +1805,87 @@
             "ui": 1,
             "ui_on_text": "",
             "ui_off_text": ""
+        },
+        {
+            "key": "field_6912b1a0d0032",
+            "label": "Outcome labels",
+            "name": "outcome_labels",
+            "aria-label": "",
+            "type": "group",
+            "instructions": "Shown next to the answers and in the summary. Leave empty to use the default.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_6912b1a0d0033",
+                    "label": "Label for Continue",
+                    "name": "pass",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Default: Continue",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "33",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "allow_in_bindings": 0,
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_6912b1a0d0034",
+                    "label": "Label for Stop",
+                    "name": "stop",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Default: Stop. For example: This usually requires a building permit",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "33",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "allow_in_bindings": 0,
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                },
+                {
+                    "key": "field_6912b1a0d0035",
+                    "label": "Label for Check",
+                    "name": "review",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Default: Check. For example: You need to find this out",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "33",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "allow_in_bindings": 0,
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": ""
+                }
+            ]
         }
     ],
     "location": [

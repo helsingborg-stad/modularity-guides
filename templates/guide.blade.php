@@ -146,8 +146,8 @@
                                             ])
                                             @endoption
                                             @if ($question['showTags'])
-                                                @element(['componentElement' => 'span', 'classList' => ['mod-guide-wizard__tag', 'mod-guide-wizard__tag--' . $option['outcome']]])
-                                                    {{ $lang['wizard_tag_' . $option['outcome']] }}
+                                                @element(['componentElement' => 'span', 'classList' => array_filter(['mod-guide-wizard__tag', 'mod-guide-wizard__tag--' . $option['outcome'], $wizard['tagLabels'][$option['outcome']]['long'] ? 'mod-guide-wizard__tag--long' : ''])])
+                                                    {{ $wizard['tagLabels'][$option['outcome']]['text'] }}
                                                 @endelement
                                             @endif
                                         @endelement

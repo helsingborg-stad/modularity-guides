@@ -31,6 +31,9 @@ Guides are shown **step by step**: one question at a time, with a progress sideb
   reason of every answer that stops or needs to be checked. Changing an answer from the summary
   leads straight back to it.
   Outcome tags are only shown on questions where an answer can end the guide.
+  *Outcome labels* (Settings) replace the default labels Continue, Stop and Check next to the
+  answers and in the summary, e.g. "This usually requires a building permit". When a label is long,
+  no label is shown in capitals.
   The setting *Show outcomes on answers* (on by default) hides the tags; the note under the answers
   is then neutral, and the outcome is only shown on the summary page.
 - **Summary page:** titles and texts for each outcome and a notice. Empty fields use default texts.
