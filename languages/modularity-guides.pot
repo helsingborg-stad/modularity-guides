@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-18T15:32:08+00:00\n"
+"POT-Creation-Date: 2026-12-18T15:36:22+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: modularity-guides\n"
@@ -53,19 +53,19 @@ msgid "Add question"
 msgstr ""
 
 #: source/php/AcfFields/php/modularity-guides-fields.php:51
-#: source/php/AcfFields/php/modularity-guides-fields.php:343
-#: source/php/AcfFields/php/modularity-guides-fields.php:844
-#: source/php/AcfFields/php/modularity-guides-fields.php:996
-#: source/php/AcfFields/php/modularity-guides-fields.php:1054
-#: source/php/AcfFields/php/modularity-guides-fields.php:1112
-#: source/php/AcfFields/php/modularity-guides-fields.php:1214
-#: source/php/AcfFields/php/modularity-guides-fields.php:1382
-#: source/php/AcfFields/php/modularity-guides-fields.php:1674
+#: source/php/AcfFields/php/modularity-guides-fields.php:371
+#: source/php/AcfFields/php/modularity-guides-fields.php:872
+#: source/php/AcfFields/php/modularity-guides-fields.php:1024
+#: source/php/AcfFields/php/modularity-guides-fields.php:1082
+#: source/php/AcfFields/php/modularity-guides-fields.php:1140
+#: source/php/AcfFields/php/modularity-guides-fields.php:1242
+#: source/php/AcfFields/php/modularity-guides-fields.php:1410
+#: source/php/AcfFields/php/modularity-guides-fields.php:1702
 msgid "Title"
 msgstr ""
 
 #: source/php/AcfFields/php/modularity-guides-fields.php:74
-#: source/php/AcfFields/php/modularity-guides-fields.php:465
+#: source/php/AcfFields/php/modularity-guides-fields.php:493
 msgid "Answers"
 msgstr ""
 
@@ -82,7 +82,7 @@ msgid "One answer"
 msgstr ""
 
 #: source/php/AcfFields/php/modularity-guides-fields.php:98
-#: source/php/AcfFields/php/modularity-guides-fields.php:1256
+#: source/php/AcfFields/php/modularity-guides-fields.php:1284
 msgid "Show advanced fields"
 msgstr ""
 
@@ -111,8 +111,8 @@ msgid "Shown next to the question."
 msgstr ""
 
 #: source/php/AcfFields/php/modularity-guides-fields.php:178
-#: source/php/AcfFields/php/modularity-guides-fields.php:509
-#: source/php/AcfFields/php/modularity-guides-fields.php:1235
+#: source/php/AcfFields/php/modularity-guides-fields.php:537
+#: source/php/AcfFields/php/modularity-guides-fields.php:1263
 msgid "Description"
 msgstr ""
 
@@ -128,295 +128,315 @@ msgstr ""
 msgid "Shown in an expandable \"Help\" section under the question."
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:239
+#: source/php/AcfFields/php/modularity-guides-fields.php:220
+msgid "Help text placement"
+msgstr ""
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:224
+msgid "Long help text is easier to find when it is open or placed under the question. Short help text can also be added to the description instead."
+msgstr ""
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:233
+msgid "Closed panel under the buttons"
+msgstr ""
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:234
+msgid "Open panel under the buttons"
+msgstr ""
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:235
+msgid "Under the question, before the answers"
+msgstr ""
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:267
 msgid "Answers and content"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:251
+#: source/php/AcfFields/php/modularity-guides-fields.php:279
 msgid "Add answers or content"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:258
-#: source/php/AcfFields/php/modularity-guides-fields.php:1297
+#: source/php/AcfFields/php/modularity-guides-fields.php:286
+#: source/php/AcfFields/php/modularity-guides-fields.php:1325
 msgid "Tip or text"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:263
-#: source/php/AcfFields/php/modularity-guides-fields.php:1016
-#: source/php/AcfFields/php/modularity-guides-fields.php:1074
-#: source/php/AcfFields/php/modularity-guides-fields.php:1132
-#: source/php/AcfFields/php/modularity-guides-fields.php:1302
+#: source/php/AcfFields/php/modularity-guides-fields.php:291
+#: source/php/AcfFields/php/modularity-guides-fields.php:1044
+#: source/php/AcfFields/php/modularity-guides-fields.php:1102
+#: source/php/AcfFields/php/modularity-guides-fields.php:1160
+#: source/php/AcfFields/php/modularity-guides-fields.php:1330
 msgid "Text"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:283
-#: source/php/AcfFields/php/modularity-guides-fields.php:427
-#: source/php/AcfFields/php/modularity-guides-fields.php:589
-#: source/php/AcfFields/php/modularity-guides-fields.php:759
-#: source/php/AcfFields/php/modularity-guides-fields.php:883
-#: source/php/AcfFields/php/modularity-guides-fields.php:1322
-#: source/php/AcfFields/php/modularity-guides-fields.php:1466
-#: source/php/AcfFields/php/modularity-guides-fields.php:1589
-#: source/php/AcfFields/php/modularity-guides-fields.php:1713
+#: source/php/AcfFields/php/modularity-guides-fields.php:311
+#: source/php/AcfFields/php/modularity-guides-fields.php:455
+#: source/php/AcfFields/php/modularity-guides-fields.php:617
+#: source/php/AcfFields/php/modularity-guides-fields.php:787
+#: source/php/AcfFields/php/modularity-guides-fields.php:911
+#: source/php/AcfFields/php/modularity-guides-fields.php:1350
+#: source/php/AcfFields/php/modularity-guides-fields.php:1494
+#: source/php/AcfFields/php/modularity-guides-fields.php:1617
+#: source/php/AcfFields/php/modularity-guides-fields.php:1741
 msgid "Show when"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:287
-#: source/php/AcfFields/php/modularity-guides-fields.php:431
-#: source/php/AcfFields/php/modularity-guides-fields.php:763
-#: source/php/AcfFields/php/modularity-guides-fields.php:887
-#: source/php/AcfFields/php/modularity-guides-fields.php:1326
-#: source/php/AcfFields/php/modularity-guides-fields.php:1470
-#: source/php/AcfFields/php/modularity-guides-fields.php:1593
-#: source/php/AcfFields/php/modularity-guides-fields.php:1717
+#: source/php/AcfFields/php/modularity-guides-fields.php:315
+#: source/php/AcfFields/php/modularity-guides-fields.php:459
+#: source/php/AcfFields/php/modularity-guides-fields.php:791
+#: source/php/AcfFields/php/modularity-guides-fields.php:915
+#: source/php/AcfFields/php/modularity-guides-fields.php:1354
+#: source/php/AcfFields/php/modularity-guides-fields.php:1498
+#: source/php/AcfFields/php/modularity-guides-fields.php:1621
+#: source/php/AcfFields/php/modularity-guides-fields.php:1745
 msgid "Show when the visitor chooses any of these answers. Leave empty to always show."
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:311
-#: source/php/AcfFields/php/modularity-guides-fields.php:405
-#: source/php/AcfFields/php/modularity-guides-fields.php:618
-#: source/php/AcfFields/php/modularity-guides-fields.php:788
-#: source/php/AcfFields/php/modularity-guides-fields.php:912
-#: source/php/AcfFields/php/modularity-guides-fields.php:1350
-#: source/php/AcfFields/php/modularity-guides-fields.php:1444
-#: source/php/AcfFields/php/modularity-guides-fields.php:1618
-#: source/php/AcfFields/php/modularity-guides-fields.php:1742
+#: source/php/AcfFields/php/modularity-guides-fields.php:339
+#: source/php/AcfFields/php/modularity-guides-fields.php:433
+#: source/php/AcfFields/php/modularity-guides-fields.php:646
+#: source/php/AcfFields/php/modularity-guides-fields.php:816
+#: source/php/AcfFields/php/modularity-guides-fields.php:940
+#: source/php/AcfFields/php/modularity-guides-fields.php:1378
+#: source/php/AcfFields/php/modularity-guides-fields.php:1472
+#: source/php/AcfFields/php/modularity-guides-fields.php:1646
+#: source/php/AcfFields/php/modularity-guides-fields.php:1770
 msgid "Toggle key"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:338
-#: source/php/AcfFields/php/modularity-guides-fields.php:1377
+#: source/php/AcfFields/php/modularity-guides-fields.php:366
+#: source/php/AcfFields/php/modularity-guides-fields.php:1405
 msgid "Text: modal"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:365
-#: source/php/AcfFields/php/modularity-guides-fields.php:1404
+#: source/php/AcfFields/php/modularity-guides-fields.php:393
+#: source/php/AcfFields/php/modularity-guides-fields.php:1432
 #: source/php/Helper/Lang.php:58
 msgid "Summary"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:385
-#: source/php/AcfFields/php/modularity-guides-fields.php:1424
+#: source/php/AcfFields/php/modularity-guides-fields.php:413
+#: source/php/AcfFields/php/modularity-guides-fields.php:1452
 msgid "Modal content"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:460
+#: source/php/AcfFields/php/modularity-guides-fields.php:488
 msgid "Answer options"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:481
+#: source/php/AcfFields/php/modularity-guides-fields.php:509
 msgid "Add answer"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:486
+#: source/php/AcfFields/php/modularity-guides-fields.php:514
 msgid "Answer"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:513
+#: source/php/AcfFields/php/modularity-guides-fields.php:541
 msgid "Optional extra line under the answer."
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:530
+#: source/php/AcfFields/php/modularity-guides-fields.php:558
 msgid "Outcome"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:534
+#: source/php/AcfFields/php/modularity-guides-fields.php:562
 msgid "Continue goes to the next question. Stop and Check end the guide and show the summary, unless \"Go through all questions\" is on in Settings."
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:543
+#: source/php/AcfFields/php/modularity-guides-fields.php:571
 msgid "Continue to next question"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:544
+#: source/php/AcfFields/php/modularity-guides-fields.php:572
 msgid "Stop the guide"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:545
+#: source/php/AcfFields/php/modularity-guides-fields.php:573
 #: source/php/Helper/Lang.php:64
 msgid "Needs to be checked"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:560
+#: source/php/AcfFields/php/modularity-guides-fields.php:588
 msgid "Reason"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:564
+#: source/php/AcfFields/php/modularity-guides-fields.php:592
 msgid "Shown on the summary page when this answer stops the guide."
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:593
+#: source/php/AcfFields/php/modularity-guides-fields.php:621
 msgid "Only show this answer when the visitor has chosen any of these answers in an earlier question. Leave empty to always show."
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:622
+#: source/php/AcfFields/php/modularity-guides-fields.php:650
 msgid "Created automatically when empty."
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:641
+#: source/php/AcfFields/php/modularity-guides-fields.php:669
 msgid "Relate to (toggle key)"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:669
-#: source/php/AcfFields/php/modularity-guides-fields.php:1499
+#: source/php/AcfFields/php/modularity-guides-fields.php:697
+#: source/php/AcfFields/php/modularity-guides-fields.php:1527
 msgid "Todo list"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:674
-#: source/php/AcfFields/php/modularity-guides-fields.php:1504
+#: source/php/AcfFields/php/modularity-guides-fields.php:702
+#: source/php/AcfFields/php/modularity-guides-fields.php:1532
 msgid "List items"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:690
-#: source/php/AcfFields/php/modularity-guides-fields.php:839
-#: source/php/AcfFields/php/modularity-guides-fields.php:1520
-#: source/php/AcfFields/php/modularity-guides-fields.php:1669
+#: source/php/AcfFields/php/modularity-guides-fields.php:718
+#: source/php/AcfFields/php/modularity-guides-fields.php:867
+#: source/php/AcfFields/php/modularity-guides-fields.php:1548
+#: source/php/AcfFields/php/modularity-guides-fields.php:1697
 msgid "Add row"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:695
-#: source/php/AcfFields/php/modularity-guides-fields.php:1525
+#: source/php/AcfFields/php/modularity-guides-fields.php:723
+#: source/php/AcfFields/php/modularity-guides-fields.php:1553
 msgid "Group"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:699
-#: source/php/AcfFields/php/modularity-guides-fields.php:1529
+#: source/php/AcfFields/php/modularity-guides-fields.php:727
+#: source/php/AcfFields/php/modularity-guides-fields.php:1557
 msgid "Items with the same group are listed together."
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:718
-#: source/php/AcfFields/php/modularity-guides-fields.php:1548
+#: source/php/AcfFields/php/modularity-guides-fields.php:746
+#: source/php/AcfFields/php/modularity-guides-fields.php:1576
 msgid "Link text"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:741
-#: source/php/AcfFields/php/modularity-guides-fields.php:1571
+#: source/php/AcfFields/php/modularity-guides-fields.php:769
+#: source/php/AcfFields/php/modularity-guides-fields.php:1599
 msgid "Link url"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:818
-#: source/php/AcfFields/php/modularity-guides-fields.php:1648
+#: source/php/AcfFields/php/modularity-guides-fields.php:846
+#: source/php/AcfFields/php/modularity-guides-fields.php:1676
 msgid "Related guides"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:823
-#: source/php/AcfFields/php/modularity-guides-fields.php:1653
+#: source/php/AcfFields/php/modularity-guides-fields.php:851
+#: source/php/AcfFields/php/modularity-guides-fields.php:1681
 #: source/php/Module.php:23
 msgid "Guides"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:865
-#: source/php/AcfFields/php/modularity-guides-fields.php:1695
+#: source/php/AcfFields/php/modularity-guides-fields.php:893
+#: source/php/AcfFields/php/modularity-guides-fields.php:1723
 msgid "Link URL"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:944
+#: source/php/AcfFields/php/modularity-guides-fields.php:972
 msgid "Summary page"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:962
+#: source/php/AcfFields/php/modularity-guides-fields.php:990
 msgid "Texts"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:966
+#: source/php/AcfFields/php/modularity-guides-fields.php:994
 msgid "Texts shown on the summary page. Leave empty to use the default texts."
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:978
+#: source/php/AcfFields/php/modularity-guides-fields.php:1006
 msgid "All questions passed"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1036
+#: source/php/AcfFields/php/modularity-guides-fields.php:1064
 msgid "An answer stops the guide"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1094
+#: source/php/AcfFields/php/modularity-guides-fields.php:1122
 msgid "An answer needs to be checked"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1170
+#: source/php/AcfFields/php/modularity-guides-fields.php:1198
 #: source/php/Helper/Lang.php:14
 msgid "Notice"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1174
+#: source/php/AcfFields/php/modularity-guides-fields.php:1202
 msgid "For example: \"This is guidance, not a decision. Your answers are not saved.\""
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1192
-#: source/php/AcfFields/php/modularity-guides-fields.php:1278
+#: source/php/AcfFields/php/modularity-guides-fields.php:1220
+#: source/php/AcfFields/php/modularity-guides-fields.php:1306
 msgid "Content"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1196
+#: source/php/AcfFields/php/modularity-guides-fields.php:1224
 msgid "Shown under the answers on the summary page, e.g. a todo list or what to do next."
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1209
+#: source/php/AcfFields/php/modularity-guides-fields.php:1237
 msgid "Add section"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1260
+#: source/php/AcfFields/php/modularity-guides-fields.php:1288
 msgid "Shows toggle keys for the content of this section. Most sections do not need them: use \"Show when\" instead."
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1282
+#: source/php/AcfFields/php/modularity-guides-fields.php:1310
 msgid "Text, modal texts, a todo list or related guides. Use Show when to show content only for some answers."
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1290
+#: source/php/AcfFields/php/modularity-guides-fields.php:1318
 msgid "Add content"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1774
+#: source/php/AcfFields/php/modularity-guides-fields.php:1802
 msgid "Settings"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1792
+#: source/php/AcfFields/php/modularity-guides-fields.php:1820
 msgid "Show outcomes on answers"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1796
+#: source/php/AcfFields/php/modularity-guides-fields.php:1824
 msgid "Shows Continue, Stop and Check next to the answers on questions where an answer can end the guide. Turn off to only show the outcome on the summary page."
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1813
+#: source/php/AcfFields/php/modularity-guides-fields.php:1841
 msgid "Go through all questions"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1817
+#: source/php/AcfFields/php/modularity-guides-fields.php:1845
 msgid "Stop and Check do not end the guide. The visitor answers every question, and the summary lists every answer that stops or needs to be checked, with its reason."
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1834
+#: source/php/AcfFields/php/modularity-guides-fields.php:1862
 msgid "Outcome labels"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1838
+#: source/php/AcfFields/php/modularity-guides-fields.php:1866
 msgid "Shown next to the answers and in the summary. Leave empty to use the default."
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1850
+#: source/php/AcfFields/php/modularity-guides-fields.php:1878
 msgid "Label for Continue"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1854
+#: source/php/AcfFields/php/modularity-guides-fields.php:1882
 msgid "Default: Continue"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1871
+#: source/php/AcfFields/php/modularity-guides-fields.php:1899
 msgid "Label for Stop"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1875
+#: source/php/AcfFields/php/modularity-guides-fields.php:1903
 msgid "Default: Stop. For example: This usually requires a building permit"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1892
+#: source/php/AcfFields/php/modularity-guides-fields.php:1920
 msgid "Label for Check"
 msgstr ""
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:1896
+#: source/php/AcfFields/php/modularity-guides-fields.php:1924
 msgid "Default: Check. For example: You need to find this out"
 msgstr ""
 

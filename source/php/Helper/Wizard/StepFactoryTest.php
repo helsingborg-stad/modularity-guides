@@ -61,4 +61,12 @@ class StepFactoryTest extends TestCase
         static::assertFalse($passOnly['showTags']);
         static::assertTrue($withStop['showTags']);
     }
+
+    public function testHelpIsClosedUnderTheButtonsByDefault(): void
+    {
+        static::assertSame('collapsed', $this->factory()->create(['help' => 'Help'], 0, 'guide')['helpPlacement']);
+        static::assertSame('collapsed', $this->factory()->create(['help_placement' => 'elsewhere'], 0, 'guide')['helpPlacement']);
+        static::assertSame('question', $this->factory()->create(['help_placement' => 'question'], 0, 'guide')['helpPlacement']);
+        static::assertSame('open', $this->factory()->create(['help_placement' => 'open'], 0, 'guide')['helpPlacement']);
+    }
 }

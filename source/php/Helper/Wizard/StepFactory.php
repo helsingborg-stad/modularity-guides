@@ -53,6 +53,7 @@ class StepFactory
             'shortTitle' => $shortTitle !== '' ? $shortTitle : $title,
             'description' => (string) ($step['description'] ?? ''),
             'help' => (string) ($step['help'] ?? ''),
+            'helpPlacement' => HelpPlacement::forStep($step),
             'icon' => trim((string) ($step['icon'] ?? '')),
             'inputType' => $type,
             'hasOptions' => $outcomes !== [],
@@ -60,5 +61,4 @@ class StepFactory
             'showTags' => array_diff($outcomes, ['pass']) !== [],
             'content' => $contents,
         ];
-    }
-}
+    }}

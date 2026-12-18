@@ -240,6 +240,11 @@ $container-md: 48em;   // sidebar with step list next to the question, answers n
       color: color('surface-contrast-muted');
     }
 
+    // Help text placed under the question ("Under the question, before the answers")
+    &__help-text > :last-child {
+      margin-bottom: 0;
+    }
+
     &__art {
       display: none;
       flex-shrink: 0;

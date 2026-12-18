@@ -16,6 +16,8 @@ Guides are shown **step by step**: one question at a time, with a progress sideb
   without the step by step frame.
 - **Per step:** *Short title* (sidebar and summary), *Icon* (Material Symbols name), *Description*,
   *Help text* and *Answers*: one answer (radio buttons) or several answers (checkboxes, default).
+  *Help text placement*: a closed panel under the buttons (default), an open panel, or under the
+  question before the answers.
 - **Per answer:** *Description* and *Outcome*:
   - *Continue to next question* (default): the visitor continues.
   - *Stop the guide*: the guide ends and the summary shows the *Reason*.

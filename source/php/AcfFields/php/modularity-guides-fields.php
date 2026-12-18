@@ -216,6 +216,34 @@ if (function_exists('acf_add_local_field_group')) {
                     'parent_repeater' => 'field_57727933e3560',
                 ),
                 8 => array(
+                    'key' => 'field_6912b1a0d0015',
+                    'label' => __('Help text placement', 'modularity-guides'),
+                    'name' => 'help_placement',
+                    'aria-label' => '',
+                    'type' => 'radio',
+                    'instructions' => __('Long help text is easier to find when it is open or placed under the question. Short help text can also be added to the description instead.', 'modularity-guides'),
+                    'required' => 0,
+                    'conditional_logic' => 0,
+                    'wrapper' => array(
+                        'width' => '',
+                        'class' => '',
+                        'id' => '',
+                    ),
+                    'choices' => array(
+                        'collapsed' => __('Closed panel under the buttons', 'modularity-guides'),
+                        'open' => __('Open panel under the buttons', 'modularity-guides'),
+                        'question' => __('Under the question, before the answers', 'modularity-guides'),
+                    ),
+                    'default_value' => 'collapsed',
+                    'return_format' => 'value',
+                    'allow_null' => 0,
+                    'other_choice' => 0,
+                    'save_other_choice' => 0,
+                    'layout' => 'vertical',
+                    'allow_in_bindings' => 0,
+                    'parent_repeater' => 'field_57727933e3560',
+                ),
+                9 => array(
                     'key' => 'field_6912b1a0d0055',
                     'label' => '',
                     'name' => '',
@@ -234,7 +262,7 @@ if (function_exists('acf_add_local_field_group')) {
                     'endpoint' => 1,
                     'parent_repeater' => 'field_57727933e3560',
                 ),
-                9 => array(
+                10 => array(
                     'key' => 'field_57727e2129817',
                     'label' => __('Answers and content', 'modularity-guides'),
                     'name' => 'content',

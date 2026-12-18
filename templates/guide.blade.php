@@ -115,6 +115,11 @@
                                     {{ $question['description'] }}
                                 @endtypography
                             @endif
+                            @if ($question['help'] && $question['helpPlacement'] === 'question')
+                                @element(['id' => $question['titleId'] . '-help', 'classList' => ['c-article', 'mod-guide-wizard__help-text', 'u-margin__top--2']])
+                                    {!! $question['help'] !!}
+                                @endelement
+                            @endif
                         @endelement
                         @if ($question['icon'])
                             @element(['classList' => ['mod-guide-wizard__art'], 'attributeList' => ['aria-hidden' => 'true']])
@@ -129,7 +134,7 @@
                                 @element([
                                     'componentElement' => 'fieldset',
                                     'classList' => ['mod-guide-wizard__options'],
-                                    'attributeList' => $question['hintId'] ? ['aria-describedby' => $question['hintId']] : [],
+                                    'attributeList' => array_filter(['aria-describedby' => trim($question['hintId'] . ($question['help'] && $question['helpPlacement'] === 'question' ? ' ' . $question['titleId'] . '-help' : ''))]),
                                 ])
                                     @element(['componentElement' => 'legend', 'classList' => ['u-sr__only']])
                                         {{ $question['title'] }}
@@ -187,9 +192,9 @@
                         @endelement
                     @endelement
 
-                    @if ($question['help'])
+                    @if ($question['help'] && $question['helpPlacement'] !== 'question')
                         @accordion(['classList' => ['mod-guide-wizard__help', 'u-margin__top--3']])
-                            @accordion__item(['heading' => $lang['wizard_help']])
+                            @accordion__item(['heading' => $lang['wizard_help'], 'attributeList' => $question['helpPlacement'] === 'open' ? ['open' => 'open'] : []])
                                 @element(['classList' => ['c-article']])
                                     {!! $question['help'] !!}
                                 @endelement
