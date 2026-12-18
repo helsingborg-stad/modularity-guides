@@ -17,7 +17,8 @@ function setup(): { answers: Answers; conditions: Conditions } {
 	return { answers, conditions: new Conditions(answers) };
 }
 
-const input = (value: string) => document.querySelector<HTMLInputElement>(`input[value="${value}"]`) as HTMLInputElement;
+const input = (value: string) =>
+	document.querySelector<HTMLInputElement>(`input[value="${value}"]`) as HTMLInputElement;
 const isShown = (value: string) => !(input(value).closest('.mod-guide-wizard__option') as HTMLElement).hidden;
 
 describe('Conditions', () => {

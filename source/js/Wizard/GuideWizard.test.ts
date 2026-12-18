@@ -243,4 +243,78 @@ describe('GuideWizard', () => {
 			expect(wizard.currentResult).toEqual({ type: 'stop', reason: 'Too big', questionIndex: null });
 		});
 	});
+
+	describe('Matomo Tag Manager events', () => {
+		type Entry = Record<string, unknown>;
+		const events = (): Entry[] => ((window as unknown as { _mtm: Entry[] })._mtm ?? []).slice();
+
+		beforeEach(() => {
+			(window as unknown as { _mtm?: Entry[] })._mtm = [];
+		});
+
+		afterEach(() => {
+			delete (window as unknown as { _mtm?: Entry[] })._mtm;
+		});
+
+		it('sends start, answered questions and the result', () => {
+			const { root, wizard } = setup();
+
+			choose(root, 'small');
+			wizard.commit(0);
+			choose(root, 'high');
+			wizard.commit(1);
+
+			expect(events()).toEqual([
+				{ event: 'guide_start', guideTitle: 'Test guide' },
+				{
+					event: 'guide_question_answered',
+					guideTitle: 'Test guide',
+					guideQuestionNumber: 1,
+					guideQuestionTitle: 'Size',
+					guideOutcome: 'pass',
+				},
+				{
+					event: 'guide_question_answered',
+					guideTitle: 'Test guide',
+					guideQuestionNumber: 2,
+					guideQuestionTitle: 'Height',
+					guideOutcome: 'stop',
+				},
+				{
+					event: 'guide_result',
+					guideTitle: 'Test guide',
+					guideOutcome: 'stop',
+					guideQuestionNumber: 2,
+					guideQuestionTitle: 'Height',
+				},
+			]);
+		});
+
+		it('starts a new run after a restart', () => {
+			const { root, wizard } = setup();
+
+			choose(root, 'small');
+			wizard.commit(0);
+			wizard.restart();
+			choose(root, 'small');
+			wizard.commit(0);
+
+			expect(events().map((entry) => entry.event)).toEqual([
+				'guide_start',
+				'guide_question_answered',
+				'guide_restart',
+				'guide_start',
+				'guide_question_answered',
+			]);
+		});
+
+		it('does nothing on pages without Tag Manager', () => {
+			delete (window as unknown as { _mtm?: Entry[] })._mtm;
+			const { root, wizard } = setup();
+
+			choose(root, 'large');
+			expect(() => wizard.commit(0)).not.toThrow();
+			expect((window as unknown as { _mtm?: Entry[] })._mtm).toBeUndefined();
+		});
+	});
 });

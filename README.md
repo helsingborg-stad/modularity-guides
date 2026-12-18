@@ -42,6 +42,24 @@ Guides are shown **step by step**: one question at a time, with a progress sideb
   Visitors can edit answers, print/save as PDF, save their answers as a text file or start over.
   Nothing is sent or stored.
 
+## Statistics (Matomo Tag Manager)
+
+The guide changes steps without page loads, so it pushes events to Matomo Tag Manager's data
+layer (`window._mtm`). They do nothing until a trigger is set up in Tag Manager, and nothing is
+pushed on pages without Tag Manager. No answers typed by the visitor are sent, only:
+
+| Event | When | Data layer variables |
+| --- | --- | --- |
+| `guide_start` | first answered question (again after *Start over*) | `guideTitle` |
+| `guide_question_answered` | *Continue* on a question | `guideTitle`, `guideQuestionNumber`, `guideQuestionTitle`, `guideOutcome` |
+| `guide_result` | the summary is reached | `guideTitle`, `guideOutcome`, and the question that stopped the guide |
+| `guide_print`, `guide_download` | *Print* / *Save answers as text* | `guideTitle`, `guideOutcome` |
+| `guide_restart` | *Start over* | `guideTitle` |
+
+`guideOutcome` is `pass`, `stop` or `review`. In Tag Manager, use a *Custom Event* trigger per
+event and *Data-Layer* variables for the values, e.g. a Matomo event tag with category
+`{{guideTitle}}`, action `guide_result` and name `{{guideOutcome}}`.
+
 ## Editing a guide
 
 The edit screen has three tabs: **Questions**, **Summary page** and **Settings**.
