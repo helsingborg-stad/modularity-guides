@@ -26,6 +26,10 @@ Guides are shown **step by step**: one question at a time, with a progress sideb
   answer cannot be chosen, and it is cleared if the visitor changes the earlier answer.
 
   With several answers, the most severe outcome wins (stop before check before continue).
+  With the setting *Go through all questions* (off by default), Stop and Check do not end the
+  guide: the visitor answers every question, and the summary shows the most severe outcome and the
+  reason of every answer that stops or needs to be checked. Changing an answer from the summary
+  leads straight back to it.
   Outcome tags are only shown on questions where an answer can end the guide.
   The setting *Show outcomes on answers* (on by default) hides the tags; the note under the answers
   is then neutral, and the outcome is only shown on the summary page.

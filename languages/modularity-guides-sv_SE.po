@@ -150,34 +150,34 @@ msgstr "Det här svaret ger ett stopp. Fortsätt för att se orsaken och nästa 
 msgid "This answer needs to be checked. Continue to see what is missing."
 msgstr "Det här svaret behöver kontrolleras. Fortsätt för att se vad som saknas."
 
-#: source/php/Helper/Lang.php:55
+#: source/php/Helper/Lang.php:57
 msgid "Help with the question"
 msgstr "Hjälp med frågan"
 
 #: source/php/AcfFields/php/modularity-guides-fields.php:365
 #: source/php/AcfFields/php/modularity-guides-fields.php:1404
-#: source/php/Helper/Lang.php:56
+#: source/php/Helper/Lang.php:58
 msgid "Summary"
 msgstr "Sammanfattning"
 
-#: source/php/Helper/Lang.php:57
+#: source/php/Helper/Lang.php:59
 msgid "Your answers"
 msgstr "Dina svar"
 
-#: source/php/Helper/Lang.php:58
+#: source/php/Helper/Lang.php:60
 msgid "Edit"
 msgstr "Ändra"
 
-#: source/php/Helper/Lang.php:59
+#: source/php/Helper/Lang.php:61
 msgid "Not answered"
 msgstr "Inte besvarad"
 
-#: source/php/Helper/Lang.php:60
+#: source/php/Helper/Lang.php:62
 msgid "Stops the guide"
 msgstr "Stopp i guiden"
 
 #: source/php/AcfFields/php/modularity-guides-fields.php:545
-#: source/php/Helper/Lang.php:61
+#: source/php/Helper/Lang.php:64
 msgid "Needs to be checked"
 msgstr "Behöver kontrolleras"
 
@@ -190,68 +190,68 @@ msgstr[0] "%s fråga återstår."
 msgstr[1] "%s frågor återstår."
 
 #. translators: %s: short title of the question where the guide stopped
-#: source/php/Helper/Lang.php:63
+#: source/php/Helper/Lang.php:66
 #, php-format
 msgid "The guide stopped at \"%s\". The other questions have not been assessed."
 msgstr "Guiden stannade vid \"%s\". Övriga frågor har inte bedömts."
 
-#: source/php/Helper/Lang.php:64
+#: source/php/Helper/Lang.php:67
 msgid "Print / save as PDF"
 msgstr "Skriv ut / spara PDF"
 
-#: source/php/Helper/Lang.php:65
+#: source/php/Helper/Lang.php:68
 msgid "Save answers as text"
 msgstr "Spara svar som text"
 
-#: source/php/Helper/Lang.php:66
+#: source/php/Helper/Lang.php:69
 msgid "Your answers have been saved as a text file."
 msgstr "Dina svar har sparats som en textfil."
 
-#: source/php/Helper/Lang.php:67
+#: source/php/Helper/Lang.php:70
 msgid "Start over"
 msgstr "Börja om"
 
-#: source/php/Helper/Lang.php:68
+#: source/php/Helper/Lang.php:71
 msgid "Do you want to start over?"
 msgstr "Vill du börja om?"
 
-#: source/php/Helper/Lang.php:69
+#: source/php/Helper/Lang.php:72
 msgid "Your answers will be cleared. Save the summary first if you want to keep it."
 msgstr "Dina svar rensas. Spara sammanfattningen först om du vill behålla den."
 
-#: source/php/Helper/Lang.php:70
+#: source/php/Helper/Lang.php:73
 msgid "Yes, start over"
 msgstr "Ja, börja om"
 
-#: source/php/Helper/Lang.php:71
+#: source/php/Helper/Lang.php:74
 msgid "Cancel"
 msgstr "Avbryt"
 
-#: source/php/Helper/Lang.php:72
+#: source/php/Helper/Lang.php:75
 msgid "Created"
 msgstr "Skapad"
 
-#: source/php/Helper/Lang.php:82
+#: source/php/Helper/Lang.php:85
 msgid "You have answered all questions"
 msgstr "Du har svarat på alla frågor"
 
-#: source/php/Helper/Lang.php:83
+#: source/php/Helper/Lang.php:86
 msgid "Here is a summary of your answers and what you can do next."
 msgstr "Här är en sammanfattning av dina svar och vad du kan göra härnäst."
 
-#: source/php/Helper/Lang.php:84
+#: source/php/Helper/Lang.php:87
 msgid "The guide stops here"
 msgstr "Stopp i guiden"
 
-#: source/php/Helper/Lang.php:85
+#: source/php/Helper/Lang.php:88
 msgid "One of your answers does not meet a condition in the guide. Contact us for advice on how to proceed."
 msgstr "Ett av dina svar uppfyller inte ett villkor i guiden. Kontakta oss för rådgivning om hur du kan gå vidare."
 
-#: source/php/Helper/Lang.php:86
+#: source/php/Helper/Lang.php:89
 msgid "This needs to be checked"
 msgstr "Det här behöver kontrolleras"
 
-#: source/php/Helper/Lang.php:87
+#: source/php/Helper/Lang.php:90
 msgid "The guide cannot give a preliminary answer when information is unknown. Check the information and update your answer."
 msgstr "Guiden kan inte ge ett preliminärt svar när en uppgift är okänd. Kontrollera uppgiften och uppdatera ditt svar."
 
@@ -263,17 +263,17 @@ msgid_plural "%s questions answered"
 msgstr[0] "%s besvarad"
 msgstr[1] "%s besvarade"
 
-#: source/php/Helper/Lang.php:52
+#: source/php/Helper/Lang.php:54
 msgctxt "answer outcome"
 msgid "Continue"
 msgstr "Vidare"
 
-#: source/php/Helper/Lang.php:53
+#: source/php/Helper/Lang.php:55
 msgctxt "answer outcome"
 msgid "Stop"
 msgstr "Stopp"
 
-#: source/php/Helper/Lang.php:54
+#: source/php/Helper/Lang.php:56
 msgctxt "answer outcome"
 msgid "Check"
 msgstr "Kontroll"
@@ -440,10 +440,6 @@ msgstr "Om besökaren kan välja ett eller flera svar."
 msgid "Shown in an expandable \"Help\" section under the question."
 msgstr "Visas i en utfällbar \"Hjälp\"-sektion under frågan."
 
-#: source/php/AcfFields/php/modularity-guides-fields.php:534
-msgid "Continue goes to the next question. Stop and Check end the guide and show the summary."
-msgstr "Gå vidare leder till nästa fråga. Stoppa och Behöver kontrolleras avslutar guiden och visar sammanfattningen."
-
 #: source/php/AcfFields/php/modularity-guides-fields.php:1792
 msgid "Show outcomes on answers"
 msgstr "Visa utfall vid svaren"
@@ -595,3 +591,43 @@ msgstr "Visar växlingsnycklar för innehållet i det här avsnittet. De flesta 
 #: source/php/AcfFields/php/modularity-guides-fields.php:593
 msgid "Only show this answer when the visitor has chosen any of these answers in an earlier question. Leave empty to always show."
 msgstr "Visa bara det här svaret när besökaren har valt något av dessa svar i en tidigare fråga. Lämna tomt för att alltid visa."
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:534
+msgid "Continue goes to the next question. Stop and Check end the guide and show the summary, unless \"Go through all questions\" is on in Settings."
+msgstr "Gå vidare leder till nästa fråga. Stoppa och Behöver kontrolleras avslutar guiden och visar sammanfattningen, om inte \"Gå igenom alla frågor\" är påslaget under Inställningar."
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1813
+msgid "Go through all questions"
+msgstr "Gå igenom alla frågor"
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1817
+msgid "Stop and Check do not end the guide. The visitor answers every question, and the summary lists every answer that stops or needs to be checked, with its reason."
+msgstr "Stopp och Kontroll avslutar inte guiden. Besökaren svarar på alla frågor, och sammanfattningen visar varje svar som stoppar eller behöver kontrolleras, med anledning."
+
+#: source/php/Helper/Lang.php:52
+msgid "This answer does not meet a condition in the guide. You can continue: it is listed in the summary."
+msgstr "Svaret uppfyller inte ett villkor i guiden. Du kan fortsätta – svaret visas i sammanfattningen."
+
+#: source/php/Helper/Lang.php:53
+msgid "This answer needs to be checked. You can continue: it is listed in the summary."
+msgstr "Svaret behöver kontrolleras. Du kan fortsätta – svaret visas i sammanfattningen."
+
+#: source/php/Helper/Lang.php:92
+msgid "Some answers do not meet the conditions"
+msgstr "Några svar uppfyller inte villkoren"
+
+#: source/php/Helper/Lang.php:94
+msgid "Some information needs to be checked"
+msgstr "Några uppgifter behöver kontrolleras"
+
+#: source/php/Helper/Lang.php:95
+msgid "The guide cannot give a preliminary answer while information is unknown. Check the answers marked below and update them."
+msgstr "Guiden kan inte ge ett preliminärt svar så länge uppgifter är okända. Kontrollera de markerade svaren nedan och uppdatera dem."
+
+#: source/php/Helper/Lang.php:93
+msgid "The answers marked below do not meet a condition in the guide. Contact us for advice on how to proceed."
+msgstr "De markerade svaren nedan uppfyller inte ett villkor i guiden. Kontakta oss för rådgivning om hur du kan gå vidare."
+
+#: source/php/Helper/Lang.php:63
+msgid "Does not meet the condition"
+msgstr "Uppfyller inte villkoret"

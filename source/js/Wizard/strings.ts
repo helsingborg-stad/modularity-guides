@@ -24,8 +24,13 @@ export interface WizardStrings {
 	downloadDone: string;
 	/** Neutral note used when the outcomes are hidden on the answers. */
 	noteChosen: string;
+	/** Notes under the answers when the guide continues after Stop and Check. */
+	noteStopContinue: string;
+	noteReviewContinue: string;
 	/** Setting "Show outcomes on answers" turned off. */
 	hideOutcomes: boolean;
+	/** Setting "Go through all questions": Stop and Check do not end the guide. */
+	continueAfterStop: boolean;
 }
 
 export function parseStrings(json: string | null): WizardStrings {

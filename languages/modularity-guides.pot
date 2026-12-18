@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-17T08:40:56+00:00\n"
+"POT-Creation-Date: 2026-12-18T15:26:06+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: modularity-guides\n"
@@ -191,7 +191,7 @@ msgstr ""
 
 #: source/php/AcfFields/php/modularity-guides-fields.php:365
 #: source/php/AcfFields/php/modularity-guides-fields.php:1404
-#: source/php/Helper/Lang.php:56
+#: source/php/Helper/Lang.php:58
 msgid "Summary"
 msgstr ""
 
@@ -221,7 +221,7 @@ msgid "Outcome"
 msgstr ""
 
 #: source/php/AcfFields/php/modularity-guides-fields.php:534
-msgid "Continue goes to the next question. Stop and Check end the guide and show the summary."
+msgid "Continue goes to the next question. Stop and Check end the guide and show the summary, unless \"Go through all questions\" is on in Settings."
 msgstr ""
 
 #: source/php/AcfFields/php/modularity-guides-fields.php:543
@@ -233,7 +233,7 @@ msgid "Stop the guide"
 msgstr ""
 
 #: source/php/AcfFields/php/modularity-guides-fields.php:545
-#: source/php/Helper/Lang.php:61
+#: source/php/Helper/Lang.php:64
 msgid "Needs to be checked"
 msgstr ""
 
@@ -380,6 +380,14 @@ msgstr ""
 msgid "Shows Continue, Stop and Check next to the answers on questions where an answer can end the guide. Turn off to only show the outcome on the summary page."
 msgstr ""
 
+#: source/php/AcfFields/php/modularity-guides-fields.php:1813
+msgid "Go through all questions"
+msgstr ""
+
+#: source/php/AcfFields/php/modularity-guides-fields.php:1817
+msgid "Stop and Check do not end the guide. The visitor answers every question, and the summary lists every answer that stops or needs to be checked, with its reason."
+msgstr ""
+
 #: source/php/Helper/Lang.php:15
 msgid "Send"
 msgstr ""
@@ -487,104 +495,132 @@ msgid "Continue when you are ready."
 msgstr ""
 
 #: source/php/Helper/Lang.php:52
-msgctxt "answer outcome"
-msgid "Continue"
+msgid "This answer does not meet a condition in the guide. You can continue: it is listed in the summary."
 msgstr ""
 
 #: source/php/Helper/Lang.php:53
-msgctxt "answer outcome"
-msgid "Stop"
+msgid "This answer needs to be checked. You can continue: it is listed in the summary."
 msgstr ""
 
 #: source/php/Helper/Lang.php:54
 msgctxt "answer outcome"
-msgid "Check"
+msgid "Continue"
 msgstr ""
 
 #: source/php/Helper/Lang.php:55
-msgid "Help with the question"
+msgctxt "answer outcome"
+msgid "Stop"
+msgstr ""
+
+#: source/php/Helper/Lang.php:56
+msgctxt "answer outcome"
+msgid "Check"
 msgstr ""
 
 #: source/php/Helper/Lang.php:57
-msgid "Your answers"
-msgstr ""
-
-#: source/php/Helper/Lang.php:58
-msgid "Edit"
+msgid "Help with the question"
 msgstr ""
 
 #: source/php/Helper/Lang.php:59
-msgid "Not answered"
+msgid "Your answers"
 msgstr ""
 
 #: source/php/Helper/Lang.php:60
+msgid "Edit"
+msgstr ""
+
+#: source/php/Helper/Lang.php:61
+msgid "Not answered"
+msgstr ""
+
+#: source/php/Helper/Lang.php:62
 msgid "Stops the guide"
 msgstr ""
 
-#. translators: %s: short title of the question where the guide stopped
 #: source/php/Helper/Lang.php:63
+msgid "Does not meet the condition"
+msgstr ""
+
+#. translators: %s: short title of the question where the guide stopped
+#: source/php/Helper/Lang.php:66
 #, php-format
 msgid "The guide stopped at \"%s\". The other questions have not been assessed."
 msgstr ""
 
-#: source/php/Helper/Lang.php:64
+#: source/php/Helper/Lang.php:67
 msgid "Print / save as PDF"
 msgstr ""
 
-#: source/php/Helper/Lang.php:65
+#: source/php/Helper/Lang.php:68
 msgid "Save answers as text"
 msgstr ""
 
-#: source/php/Helper/Lang.php:66
+#: source/php/Helper/Lang.php:69
 msgid "Your answers have been saved as a text file."
 msgstr ""
 
-#: source/php/Helper/Lang.php:67
+#: source/php/Helper/Lang.php:70
 msgid "Start over"
 msgstr ""
 
-#: source/php/Helper/Lang.php:68
+#: source/php/Helper/Lang.php:71
 msgid "Do you want to start over?"
 msgstr ""
 
-#: source/php/Helper/Lang.php:69
+#: source/php/Helper/Lang.php:72
 msgid "Your answers will be cleared. Save the summary first if you want to keep it."
 msgstr ""
 
-#: source/php/Helper/Lang.php:70
+#: source/php/Helper/Lang.php:73
 msgid "Yes, start over"
 msgstr ""
 
-#: source/php/Helper/Lang.php:71
+#: source/php/Helper/Lang.php:74
 msgid "Cancel"
 msgstr ""
 
-#: source/php/Helper/Lang.php:72
+#: source/php/Helper/Lang.php:75
 msgid "Created"
 msgstr ""
 
-#: source/php/Helper/Lang.php:82
+#: source/php/Helper/Lang.php:85
 msgid "You have answered all questions"
 msgstr ""
 
-#: source/php/Helper/Lang.php:83
+#: source/php/Helper/Lang.php:86
 msgid "Here is a summary of your answers and what you can do next."
 msgstr ""
 
-#: source/php/Helper/Lang.php:84
+#: source/php/Helper/Lang.php:87
 msgid "The guide stops here"
 msgstr ""
 
-#: source/php/Helper/Lang.php:85
+#: source/php/Helper/Lang.php:88
 msgid "One of your answers does not meet a condition in the guide. Contact us for advice on how to proceed."
 msgstr ""
 
-#: source/php/Helper/Lang.php:86
+#: source/php/Helper/Lang.php:89
 msgid "This needs to be checked"
 msgstr ""
 
-#: source/php/Helper/Lang.php:87
+#: source/php/Helper/Lang.php:90
 msgid "The guide cannot give a preliminary answer when information is unknown. Check the information and update your answer."
+msgstr ""
+
+#: source/php/Helper/Lang.php:92
+msgid "Some answers do not meet the conditions"
+msgstr ""
+
+#: source/php/Helper/Lang.php:93
+msgid "The answers marked below do not meet a condition in the guide. Contact us for advice on how to proceed."
+msgstr ""
+
+#: source/php/Helper/Lang.php:94
+msgid "Some information needs to be checked"
+msgstr ""
+
+#: source/php/Helper/Lang.php:95
+msgid "The guide cannot give a preliminary answer while information is unknown. Check the answers marked below and update them."
 msgstr ""
 
 #: source/php/Module.php:24

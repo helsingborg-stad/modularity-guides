@@ -32,6 +32,8 @@ class ScriptStrings
         'created' => 'wizard_created',
         'downloadDone' => 'wizard_download_done',
         'noteChosen' => 'wizard_note_chosen',
+        'noteStopContinue' => 'wizard_note_stop_continue',
+        'noteReviewContinue' => 'wizard_note_review_continue',
     ];
 
     public function __construct(

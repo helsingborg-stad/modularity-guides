@@ -79,9 +79,12 @@ export class TextExport {
 		}
 		lines.push(...labels.map((label) => `   - ${label}`));
 
-		const { outcome } = this.answers.outcomeOf(index);
+		const { outcome, reason } = this.answers.outcomeOf(index);
 		if (outcome !== 'pass') {
 			lines.push(`   (${this.strings[LABEL_KEY[outcome]]})`);
+			if (reason !== '') {
+				lines.push(`   ${reason}`);
+			}
 		}
 		return lines;
 	}

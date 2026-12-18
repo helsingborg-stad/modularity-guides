@@ -56,6 +56,8 @@ class ViewModel
             $questions = array_map(static fn(array $question): array => [...$question, 'showTags' => false], $questions);
         }
         $summaryPage = (array) ($fields['summary_page'] ?? []);
+        // Setting "Go through all questions": Stop and Check do not end the guide (off by default).
+        $continueAfterStop = (bool) ($fields['continue_after_stop'] ?? false);
 
         return [
             'id' => $guideId,
@@ -65,10 +67,30 @@ class ViewModel
             // Guides with only content (no answer options) show their content without the wizard.
             'hasQuestions' => $questions !== [],
             'summarySteps' => array_values(array_filter($steps, static fn(array $step): bool => !$step['hasOptions'])),
-            'results' => $this->resultFactory->create($summaryPage, $lang),
+            'results' => $this->resultFactory->create($summaryPage, $continueAfterStop ? self::continueResultTexts($lang) : $lang),
             'notice' => trim((string) ($summaryPage['notice'] ?? '')),
-            'script' => [...$this->scriptStrings->create($questions, $lang), 'hideOutcomes' => !$showOutcomes],
+            'script' => [
+                ...$this->scriptStrings->create($questions, $lang),
+                'hideOutcomes' => !$showOutcomes,
+                'continueAfterStop' => $continueAfterStop,
+                // "Stops the guide" would be wrong when the guide continues.
+                ...($continueAfterStop ? ['outcomeStop' => $lang['wizard_outcome_stop_all']] : []),
+            ],
         ];
+    }
+
+    /**
+     * Default result texts when the guide goes through all questions: the summary covers every
+     * answer instead of the one that ended the guide. Texts on the summary page tab still win.
+     */
+    private static function continueResultTexts(array $lang): array
+    {
+        foreach (['stop', 'review'] as $type) {
+            $lang["wizard_{$type}_title"] = $lang["wizard_{$type}_all_title"];
+            $lang["wizard_{$type}_text"] = $lang["wizard_{$type}_all_text"];
+        }
+
+        return $lang;
     }
 
     /**

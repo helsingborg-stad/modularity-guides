@@ -1,7 +1,7 @@
 import { Answers } from './Answers';
 import { Conditions } from './Conditions';
 import { hook, ROOT } from './hooks';
-import { NOTE_KEY, type Result } from './outcome';
+import { CONTINUE_NOTE_KEY, NOTE_KEY, type Result } from './outcome';
 import { Sidebar } from './Sidebar';
 import { parseStrings, type WizardStrings } from './strings';
 import { Summary } from './Summary';
@@ -88,6 +88,10 @@ export class GuideWizard {
 		if (!this.answers.isAnswered(index)) {
 			return;
 		}
+		if (this.strings.continueAfterStop) {
+			this.commitAndContinue(index);
+			return;
+		}
 		const { outcome, reason } = this.answers.outcomeOf(index);
 		const isLast = index === this.answers.count - 1;
 
@@ -99,6 +103,28 @@ export class GuideWizard {
 		}
 
 		this.lastResult = null;
+		this.furthest = Math.max(this.furthest, index + 1);
+		this.view = { kind: 'question', index: index + 1 };
+		this.render();
+	}
+
+	/**
+	 * "Go through all questions": every answer leads to the next question. The summary shows the
+	 * result of all answers after the last question, or straight away when the visitor changed
+	 * an answer from the summary and every question is answered.
+	 */
+	private commitAndContinue(index: number): void {
+		const isLast = index === this.answers.count - 1;
+		const allAnswered = this.answers.answeredCount() === this.answers.count;
+
+		if (isLast || (this.lastResult !== null && allAnswered)) {
+			this.lastResult = this.answers.overallResult();
+			this.furthest = Math.max(this.furthest, index);
+			this.view = { kind: 'result' };
+			this.render();
+			return;
+		}
+
 		this.furthest = Math.max(this.furthest, index + 1);
 		this.view = { kind: 'question', index: index + 1 };
 		this.render();
@@ -201,9 +227,10 @@ export class GuideWizard {
 		}
 
 		// With outcomes hidden, the note must not reveal what the answer leads to.
+		const noteKeys = this.strings.continueAfterStop ? CONTINUE_NOTE_KEY : NOTE_KEY;
 		let text = this.strings.hideOutcomes
 			? this.strings.noteChosen
-			: (this.strings[NOTE_KEY[this.answers.outcomeOf(index).outcome]] as string);
+			: (this.strings[noteKeys[this.answers.outcomeOf(index).outcome]] as string);
 		if (!answered) {
 			text = this.answers.isSingleChoice(index) ? this.strings.chooseOne : this.strings.chooseMany;
 		} else if (!changed) {

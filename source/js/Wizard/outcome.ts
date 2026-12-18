@@ -19,6 +19,13 @@ export const NOTE_KEY: Record<Outcome, keyof WizardStrings> = {
 	review: 'noteReview',
 };
 
+/** Notes when the guide continues after Stop and Check ("Go through all questions"). */
+export const CONTINUE_NOTE_KEY: Record<Outcome, keyof WizardStrings> = {
+	pass: 'notePass',
+	stop: 'noteStopContinue',
+	review: 'noteReviewContinue',
+};
+
 export const LABEL_KEY: Record<Exclude<Outcome, 'pass'>, keyof WizardStrings> = {
 	stop: 'outcomeStop',
 	review: 'outcomeReview',
@@ -26,6 +33,8 @@ export const LABEL_KEY: Record<Exclude<Outcome, 'pass'>, keyof WizardStrings> = 
 
 export const toOutcome = (value: string | null | undefined): Outcome =>
 	value === 'stop' || value === 'review' ? value : 'pass';
+
+export const isWorse = (outcome: Outcome, than: Outcome): boolean => WEIGHT[outcome] > WEIGHT[than];
 
 /**
  * The most severe outcome among the given inputs wins (stop > review > pass).

@@ -522,7 +522,7 @@
                                             "name": "outcome",
                                             "aria-label": "",
                                             "type": "select",
-                                            "instructions": "Continue goes to the next question. Stop and Check end the guide and show the summary.",
+                                            "instructions": "Continue goes to the next question. Stop and Check end the guide and show the summary, unless \"Go through all questions\" is on in Settings.",
                                             "required": 0,
                                             "conditional_logic": 0,
                                             "wrapper": {
@@ -1784,6 +1784,27 @@
             "ui": 1,
             "ui_on_text": "",
             "ui_off_text": ""
+        },
+        {
+            "key": "field_6912b1a0d0031",
+            "label": "Go through all questions",
+            "name": "continue_after_stop",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Stop and Check do not end the guide. The visitor answers every question, and the summary lists every answer that stops or needs to be checked, with its reason.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "allow_in_bindings": 0,
+            "ui": 1,
+            "ui_on_text": "",
+            "ui_off_text": ""
         }
     ],
     "location": [
@@ -1805,7 +1826,8 @@
     "description": "",
     "show_in_rest": false,
     "display_title": "",
-    "allow_ai_access": false,
-    "ai_description": ""
+    "enable_acf_abilities": true,
+    "ai_description": "",
+    "allow_ai_access": false
 }]
 

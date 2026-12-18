@@ -531,7 +531,7 @@ if (function_exists('acf_add_local_field_group')) {
                                             'name' => 'outcome',
                                             'aria-label' => '',
                                             'type' => 'select',
-                                            'instructions' => __('Continue goes to the next question. Stop and Check end the guide and show the summary.', 'modularity-guides'),
+                                            'instructions' => __('Continue goes to the next question. Stop and Check end the guide and show the summary, unless "Go through all questions" is on in Settings.', 'modularity-guides'),
                                             'required' => 0,
                                             'conditional_logic' => 0,
                                             'wrapper' => array(
@@ -1808,6 +1808,27 @@ if (function_exists('acf_add_local_field_group')) {
             'ui_on_text' => '',
             'ui_off_text' => '',
         ),
+        7 => array(
+            'key' => 'field_6912b1a0d0031',
+            'label' => __('Go through all questions', 'modularity-guides'),
+            'name' => 'continue_after_stop',
+            'aria-label' => '',
+            'type' => 'true_false',
+            'instructions' => __('Stop and Check do not end the guide. The visitor answers every question, and the summary lists every answer that stops or needs to be checked, with its reason.', 'modularity-guides'),
+            'required' => 0,
+            'conditional_logic' => 0,
+            'wrapper' => array(
+                'width' => '',
+                'class' => '',
+                'id' => '',
+            ),
+            'message' => '',
+            'default_value' => 0,
+            'allow_in_bindings' => 0,
+            'ui' => 1,
+            'ui_on_text' => '',
+            'ui_off_text' => '',
+        ),
     ),
     'location' => array(
         0 => array(
@@ -1828,8 +1849,9 @@ if (function_exists('acf_add_local_field_group')) {
     'description' => '',
     'show_in_rest' => false,
     'display_title' => '',
-    'allow_ai_access' => false,
+    'enable_acf_abilities' => true,
     'ai_description' => '',
+    'allow_ai_access' => false,
 ));
 
 }

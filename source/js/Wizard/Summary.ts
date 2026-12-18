@@ -105,7 +105,7 @@ export class Summary {
 
 		list.append(...labels.map((label) => this.chip(label, 'mod-guide-wizard__chip')));
 
-		const { outcome } = this.answers.outcomeOf(index);
+		const { outcome, reason } = this.answers.outcomeOf(index);
 		if (outcome !== 'pass') {
 			list.append(
 				this.chip(
@@ -115,6 +115,13 @@ export class Summary {
 			);
 		}
 		dd.append(list);
+		// Why the answer stops or needs to be checked, so every flagged answer explains itself.
+		if (outcome !== 'pass' && reason !== '') {
+			const why = document.createElement('p');
+			why.className = 'mod-guide-wizard__answer-reason';
+			why.textContent = reason;
+			dd.append(why);
+		}
 		return dd;
 	}
 

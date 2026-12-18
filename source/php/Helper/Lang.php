@@ -49,6 +49,8 @@ class Lang
             'wizard_note_review' => __('This answer needs to be checked. Continue to see what is missing.', 'modularity-guides'),
             // Used instead of the notes above when outcomes are hidden on the answers.
             'wizard_note_chosen' => __('Continue when you are ready.', 'modularity-guides'),
+            'wizard_note_stop_continue' => __('This answer does not meet a condition in the guide. You can continue: it is listed in the summary.', 'modularity-guides'),
+            'wizard_note_review_continue' => __('This answer needs to be checked. You can continue: it is listed in the summary.', 'modularity-guides'),
             'wizard_tag_pass' => _x('Continue', 'answer outcome', 'modularity-guides'),
             'wizard_tag_stop' => _x('Stop', 'answer outcome', 'modularity-guides'),
             'wizard_tag_review' => _x('Check', 'answer outcome', 'modularity-guides'),
@@ -58,6 +60,7 @@ class Lang
             'wizard_edit' => __('Edit', 'modularity-guides'),
             'wizard_not_answered' => __('Not answered', 'modularity-guides'),
             'wizard_outcome_stop' => __('Stops the guide', 'modularity-guides'),
+            'wizard_outcome_stop_all' => __('Does not meet the condition', 'modularity-guides'),
             'wizard_outcome_review' => __('Needs to be checked', 'modularity-guides'),
             /* translators: %s: short title of the question where the guide stopped */
             'wizard_stopped_at' => __('The guide stopped at "%s". The other questions have not been assessed.', 'modularity-guides'),
@@ -85,6 +88,11 @@ class Lang
             'wizard_stop_text' => __('One of your answers does not meet a condition in the guide. Contact us for advice on how to proceed.', 'modularity-guides'),
             'wizard_review_title' => __('This needs to be checked', 'modularity-guides'),
             'wizard_review_text' => __('The guide cannot give a preliminary answer when information is unknown. Check the information and update your answer.', 'modularity-guides'),
+            // Setting "Go through all questions": the summary covers every answer, not the one that stopped the guide.
+            'wizard_stop_all_title' => __('Some answers do not meet the conditions', 'modularity-guides'),
+            'wizard_stop_all_text' => __('The answers marked below do not meet a condition in the guide. Contact us for advice on how to proceed.', 'modularity-guides'),
+            'wizard_review_all_title' => __('Some information needs to be checked', 'modularity-guides'),
+            'wizard_review_all_text' => __('The guide cannot give a preliminary answer while information is unknown. Check the answers marked below and update them.', 'modularity-guides'),
         ];
     }
 }

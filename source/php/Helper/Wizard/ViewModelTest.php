@@ -28,9 +28,12 @@ class ViewModelTest extends TestCase
         foreach (['pass', 'stop', 'review'] as $type) {
             $lang['wizard_' . $type . '_title'] = 'Default ' . $type . ' title';
             $lang['wizard_' . $type . '_text'] = 'Default ' . $type . ' text';
+            $lang['wizard_' . $type . '_all_title'] = 'All ' . $type . ' title';
+            $lang['wizard_' . $type . '_all_text'] = 'All ' . $type . ' text';
         }
         foreach (['summary', 'choose_one', 'choose_many', 'saved_answer', 'note_pass', 'note_stop', 'note_review',
-            'your_answers', 'edit', 'not_answered', 'outcome_stop', 'outcome_review', 'created', 'download_done', 'note_chosen'] as $key) {
+            'your_answers', 'edit', 'not_answered', 'outcome_stop', 'outcome_review', 'created', 'download_done', 'note_chosen',
+            'note_stop_continue', 'note_review_continue', 'outcome_stop_all'] as $key) {
             $lang['wizard_' . $key] = $key;
         }
 
@@ -101,6 +104,32 @@ class ViewModelTest extends TestCase
         static::assertSame('Default pass title', $results['pass']['title']);
         static::assertStringContainsString('Default review text', $results['review']['messageHtml']);
         static::assertSame('Notice', $result['notice']);
+    }
+
+    public function testStopsAtTheFirstStopOrCheckByDefault(): void
+    {
+        $result = $this->create(['steps' => [$this->question('First')]]);
+
+        static::assertFalse($result['script']['continueAfterStop']);
+        static::assertSame('outcome_stop', $result['script']['outcomeStop']);
+        static::assertSame('Default stop title', $result['results'][1]['title']);
+    }
+
+    public function testCanGoThroughAllQuestions(): void
+    {
+        $result = $this->create([
+            'continue_after_stop' => true,
+            'summary_page' => ['review_title' => 'Own review title'],
+            'steps' => [$this->question('First')],
+        ]);
+
+        static::assertTrue($result['script']['continueAfterStop']);
+        static::assertSame('note_stop_continue', $result['script']['noteStopContinue']);
+        static::assertSame('outcome_stop_all', $result['script']['outcomeStop']);
+        static::assertSame('Default pass title', $result['results'][0]['title']);
+        static::assertSame('All stop title', $result['results'][1]['title']);
+        static::assertStringContainsString('All stop text', $result['results'][1]['messageHtml']);
+        static::assertSame('Own review title', $result['results'][2]['title'], 'Texts on the summary page tab still win');
     }
 
     public function testHandlesMissingSteps(): void

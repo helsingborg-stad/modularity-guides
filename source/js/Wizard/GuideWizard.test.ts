@@ -22,7 +22,10 @@ const strings: WizardStrings = {
 	created: 'Created',
 	downloadDone: 'Downloaded',
 	noteChosen: 'Continue when ready',
+	noteStopContinue: 'Note stop, continue',
+	noteReviewContinue: 'Note review, continue',
 	hideOutcomes: false,
+	continueAfterStop: false,
 };
 
 const option = (question: number, value: string, outcome: string, reason = '') =>
@@ -48,7 +51,7 @@ function setup(overrides: Partial<WizardStrings> = {}): { root: HTMLElement; wiz
 			<button data-js-guide-wizard-jump="1"></button>
 			<button data-js-guide-wizard-jump="summary"></button>
 			${question(0, 'Size', option(0, 'small', 'pass') + option(0, 'large', 'stop', 'Too big') + option(0, 'unknown', 'review'))}
-			${question(1, 'Height', option(1, 'low', 'pass') + option(1, 'high', 'stop'))}
+			${question(1, 'Height', option(1, 'low', 'pass') + option(1, 'high', 'stop', 'Too high'))}
 			<section data-js-guide-wizard-result hidden>
 				<div data-js-guide-wizard-hero="pass" tabindex="-1" hidden><strong data-js-guide-wizard-reason hidden></strong></div>
 				<div data-js-guide-wizard-hero="stop" tabindex="-1" hidden><strong data-js-guide-wizard-reason hidden></strong></div>
@@ -187,5 +190,57 @@ describe('GuideWizard', () => {
 		expect(summary).toContain('TEST GUIDE');
 		expect(summary).toContain('1. Size\r\n   - unknown\r\n   (Check)');
 		expect(summary).toContain('2. Height\r\n   Not answered');
+	});
+
+	describe('going through all questions', () => {
+		it('continues after a stop answer and shows the result of all answers last', () => {
+			const { root, wizard } = setup({ continueAfterStop: true });
+
+			choose(root, 'large');
+			expect(text(root, 'note')).toBe('Note stop, continue');
+			wizard.commit(0);
+			expect(wizard.currentView).toEqual({ kind: 'question', index: 1 });
+
+			choose(root, 'high');
+			wizard.commit(1);
+
+			expect(wizard.currentResult).toEqual({ type: 'stop', reason: '', questionIndex: null });
+			expect(root.querySelector<HTMLElement>('[data-js-guide-wizard-remaining]')?.hidden).toBe(true);
+			expect(
+				[...root.querySelectorAll('.mod-guide-wizard__answer-reason')].map((reason) => reason.textContent),
+			).toEqual(['Too big', 'Too high']);
+		});
+
+		it('lets a stop answer win over an answer that needs to be checked', () => {
+			const { root, wizard } = setup({ continueAfterStop: true });
+
+			choose(root, 'unknown');
+			wizard.commit(0);
+			choose(root, 'low');
+			wizard.commit(1);
+			expect(wizard.currentResult).toEqual({ type: 'review', reason: '', questionIndex: null });
+
+			wizard.goTo(1);
+			choose(root, 'high');
+			wizard.commit(1);
+			expect(wizard.currentResult?.type).toBe('stop');
+		});
+
+		it('returns to the summary after an answer is changed from it', () => {
+			const { root, wizard } = setup({ continueAfterStop: true });
+
+			choose(root, 'small');
+			wizard.commit(0);
+			choose(root, 'low');
+			wizard.commit(1);
+			expect(wizard.currentResult?.type).toBe('pass');
+
+			wizard.goTo(0);
+			choose(root, 'large');
+			wizard.commit(0);
+
+			expect(wizard.currentView).toEqual({ kind: 'result' });
+			expect(wizard.currentResult).toEqual({ type: 'stop', reason: 'Too big', questionIndex: null });
+		});
 	});
 });
